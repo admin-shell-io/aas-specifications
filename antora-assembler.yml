@@ -12,6 +12,6 @@ asciidoc:
 build:
   build:
   # Command to enable line numbers during Review
-  # command: bundle exec asciidoctor-pdf -r ./extended.rb -r asciidoctor-diagram 
-  command: bundle exec asciidoctor-pdf -r asciidoctor-diagram 
+  command: bundle exec asciidoctor-pdf -r ./extended.rb -r asciidoctor-diagram 
+  # command: bundle exec asciidoctor-pdf -r asciidoctor-diagram 
   keep_aggregate_source: true
